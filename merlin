@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mon Blog</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f6f8;
+    color:#333;
+}
+
+header{
+    background:#111;
+    color:white;
+    padding:30px;
+    text-align:center;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#00bcd4;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+article{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+article h2{
+    margin-top:0;
+}
+
+.date{
+    color:gray;
+    font-size:14px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    color:white;
+    margin-top:40px;
+}
+
+button{
+    background:#00bcd4;
+    border:none;
+    padding:10px 15px;
+    border-radius:6px;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0097a7;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Mon Blog</h1>
+<p>Bienvenue sur mon blog personnel</p>
+</header>
+
+<nav>
+<a href="#">Accueil</a>
+<a href="#">Articles</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+<article>
+<h2>Mon premier article</h2>
+<p class="date">13 mars 2026</p>
+<p>
+Ce blog est créé uniquement dans le but que qqn le voit un jour car il relate des faits absolument grotesques 
+</p>
+<button>Lire plus</button>
+</article>
+
+
+<article>
+<h2>Les faits que je reproche dans ce blog</h2>
+<p class="date">10 mars 2026</p>
+<p>
+Je vais essayer de rester poli car je ne tiens pas trop a comparaitre devant un conseil de discipline étant donné que je suis un bon élève et que je ne voudrais pas m'y retrouver a cause du comportement horrible dont MME COLLIGNON a fait preuve
+</p>
+</article>
+
+</div>
+
+<footer>
+<p>© 2026 Mon Blog</p>
+</footer>
+
+</body>
+</html>
